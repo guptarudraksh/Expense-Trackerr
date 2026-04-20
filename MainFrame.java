@@ -28,7 +28,7 @@ public class MainFrame extends JFrame {
         JPanel topPanel = new JPanel(new FlowLayout(FlowLayout.CENTER));
         topPanel.setBackground(Color.WHITE);
         topPanel.setBorder(new EmptyBorder(10, 10, 10, 10));
-        totalSpentLabel = new JLabel("Total Spent: $0.00");
+        totalSpentLabel = new JLabel("Total Spent: ₹0.00");
         totalSpentLabel.setFont(new Font("Arial", Font.BOLD, 18));
         topPanel.add(totalSpentLabel);
         add(topPanel, BorderLayout.NORTH);
@@ -87,7 +87,7 @@ public class MainFrame extends JFrame {
     }
 
     public void refreshTotalSpent() {
-        totalSpentLabel.setText(String.format("Total Spent: $%.2f", expenseManager.getTotalSpent()));
+        totalSpentLabel.setText(String.format("Total Spent: ₹%.2f", expenseManager.getTotalSpent()));
     }
 
     public void switchToAddExpensePanel() {

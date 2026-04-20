@@ -76,7 +76,7 @@ public class SummaryPanel extends JPanel {
 
         JPanel bottomPanel = new JPanel(new FlowLayout(FlowLayout.RIGHT));
         bottomPanel.setBackground(new Color(245, 245, 245));
-        monthTotalLabel = new JLabel("Total Spent this Month: $0.00");
+        monthTotalLabel = new JLabel("Total Spent this Month: ₹0.00");
         monthTotalLabel.setFont(new Font("Arial", Font.BOLD, 16));
         bottomPanel.add(monthTotalLabel);
         add(bottomPanel, BorderLayout.SOUTH);
@@ -103,6 +103,6 @@ public class SummaryPanel extends JPanel {
             });
             total += e.getAmount();
         }
-        monthTotalLabel.setText(String.format("Total Spent this Month: $%.2f", total));
+        monthTotalLabel.setText(String.format("Total Spent this Month: ₹%.2f", total));
     }
 }
